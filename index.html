@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#050506">
+<title>Return Or Terminate</title>
+<meta property="og:title" content="Return Or Terminate">
+<meta property="og:description" content="最大4人のホラーサバイバルFPS">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://wwwnd.github.io/DeathGame-releases/hp/card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<!-- 友達に送るゲームのページ。tools/release.py が {{…}} を埋めて index.html にする。絵と字は tools/release_site/hp/(字を足したら tools/make_site_fonts.py) -->
+<style>
+  @font-face { font-family:"Hanken"; src:url(hp/en.woff2) format("woff2"); font-weight:100 900; font-display:swap; }
+  @font-face { font-family:"ZenKaku"; src:url(hp/ja.woff2) format("woff2"); font-display:swap; }
+  :root { --bg:#050506; --text:#ececea; --sub:#a3a3a0; --dim:#7b7b79; --line:#3a3a3a; --red:#d8412f; }
+  * { box-sizing:border-box; margin:0; }
+  body { background:var(--bg); color:var(--text); font-family:"Hanken","ZenKaku","Yu Gothic","Hiragino Sans",sans-serif;
+         line-height:1.8; -webkit-font-smoothing:antialiased; }
+  html, body { overflow-x:clip; }
+  main { position:relative; max-width:1240px; margin:0 auto; padding:0 clamp(24px,6vw,72px); }
+  .body { position:absolute; z-index:-1; top:0; right:clamp(0px,4vw,60px); width:min(46vw,600px); aspect-ratio:1/2;
+          -webkit-mask-image:linear-gradient(#000 35%,transparent 82%); mask-image:linear-gradient(#000 35%,transparent 82%); }
+  .body img { position:absolute; inset:0; width:100%; height:100%; opacity:.62; }
+  .body img + img { opacity:.3; animation:beat 3.4s ease-in-out infinite; }
+  @keyframes beat { 0%,100% { opacity:.12; } 45% { opacity:.95; } }
+  .top { min-height:min(100svh,860px); display:flex; flex-direction:column; justify-content:center; padding:64px 0; }
+  h1 { font-weight:300; font-size:clamp(52px,8.4vw,112px); line-height:1.08; letter-spacing:.03em; color:#8d8d8a; }
+  h1 span { display:block; }
+  h1 b { font-weight:300; color:#fff; }
+  .what { margin:28px 0 44px; font-size:17px; }
+  .dl { align-self:flex-start; min-width:300px; padding:19px 40px; background:var(--text); color:#0a0a0a; text-align:center;
+        text-decoration:none; font-size:19px; line-height:1.4; transition:background .2s,color .2s; }
+  .dl:hover { background:var(--red); color:#fff; }
+  .dl:focus-visible { outline:2px solid var(--red); outline-offset:4px; }
+  .meta { margin-top:16px; color:var(--sub); font-size:14px; }
+  .phone { display:none; margin-top:6px; font-size:14px; }
+  .start { max-width:560px; padding:0 0 112px; }
+  h2 { font-weight:400; font-size:20px; padding-bottom:14px; border-bottom:1px solid var(--line); }
+  ol { list-style:none; padding:0; counter-reset:n; }
+  li { counter-increment:n; display:grid; grid-template-columns:36px 1fr; padding:18px 0; border-bottom:1px solid #1d1d1d; font-size:16px; }
+  li::before { content:counter(n); color:var(--dim); }
+  li small { display:block; color:var(--sub); font-size:14px; }
+  @media (hover:none) and (pointer:coarse) { .phone { display:block; } }
+  @media (max-width:720px) {
+    .body { width:100vw; right:0; top:0; }
+    .body img { opacity:.5; }
+    .top { min-height:100svh; justify-content:flex-end; padding:0 0 56px; }
+    h1 { font-size:clamp(46px,15vw,76px); }
+    .what { margin:18px 0 28px; }
+    .dl { align-self:stretch; min-width:0; }
+  }
+  @media (prefers-reduced-motion:reduce) { .body img + img { animation:none; opacity:.6; } .dl { transition:none; } }
+</style>
+</head>
+<body>
+<main>
+  <div class="body" aria-hidden="true"><img src="hp/body.webp" alt=""><img src="hp/heart.webp" alt=""></div>
+  <section class="top">
+    <h1><span><b>R</b>eturn</span><span><b>O</b>r</span><span><b>T</b>erminate</span></h1>
+    <p class="what">最大4人のホラーサバイバルFPS</p>
+    <a class="dl">準備中</a>
+    <p class="meta">Windows</p>
+    <p class="phone">Windowsのパソコンで開いてください。</p>
+  </section>
+  <section class="start">
+    <h2>始め方</h2>
+    <ol>
+      <li><div>zipを右クリックして「すべて展開」</div></li>
+      <li><div>ReturnOrTerminate.exe を開く<small>青い警告が出たら「詳細情報」、「実行」の順に押す</small></div></li>
+      <li><div>読み込みが終わるまで待つ<small>初回だけ、ゲーム本体をダウンロードします</small></div></li>
+    </ol>
+  </section>
+</main>
+</body>
+</html>
