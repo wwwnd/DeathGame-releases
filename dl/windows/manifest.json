@@ -1,12 +1,13 @@
 {
- "version": "0.1.20",
+ "version": "0.1.21",
  "date": "2026-12-26",
- "time": "2026-12-26T09:20:03+00:00",
- "code": "d24e592",
+ "time": "2026-12-26T11:35:28+00:00",
+ "code": "055c349",
  "base_code": "89e54f3",
  "platform": "windows",
  "notes": [
-  "報告に、出撃を通した速さが付くようにした"
+  "武器・敵・町の音と動きを足した",
+  "協力プレイで、お金や渡した物が消える所を直した"
  ],
  "files": [
   {
@@ -66,11 +67,19 @@
    ]
   },
   {
-   "path": "_update/patch.pck",
-   "size": 1247280,
-   "sha256": "f9fa764563872dc63d3fb6a824bcf2ec518cf6b778c007f692aae03d9a7b2ace",
+   "path": "_update/add4.pck",
+   "size": 28774156,
+   "sha256": "91a7b62a3cd9ca89f461cca3d9ebf1b91d11a415dd3ee9f67109483e7bc94a2e",
    "parts": [
-    "f/f9fa764563872dc63d3fb6a8.0"
+    "f/91a7b62a3cd9ca89f461cca3.0"
+   ]
+  },
+  {
+   "path": "_update/patch.pck",
+   "size": 1440168,
+   "sha256": "4cbc8ce99173152889a26ac4f60603478b7ab348ae36f1efde0d75c6835ea4dd",
+   "parts": [
+    "f/4cbc8ce99173152889a26ac4.0"
    ]
   },
   {
