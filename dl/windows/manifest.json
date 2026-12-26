@@ -1,14 +1,14 @@
 {
- "version": "0.1.22",
+ "version": "0.1.23",
  "date": "2026-12-26",
- "time": "2026-12-26T13:25:49+00:00",
- "code": "d2a55c4",
+ "time": "2026-12-26T15:28:30+00:00",
+ "code": "b2f4358",
  "base_code": "89e54f3",
  "platform": "windows",
  "notes": [
-  "アーマーと、数字キーで使う道具",
-  "体に付ける機械「尾」と「殻」",
-  "渡した物が、通信が切れても消えない"
+  "4つの町を作り直した",
+  "敵・手元・機械・音・アイコンを見直した",
+  "銃を眺める動き。補給の箱が開く"
  ],
  "files": [
   {
@@ -84,11 +84,22 @@
    ]
   },
   {
-   "path": "_update/patch.pck",
-   "size": 1523448,
-   "sha256": "e656b6e4b69fcae8d15b4cb5046a25f67c7185485e9d4aadff2d2e2320d24567",
+   "path": "_update/add6.pck",
+   "size": 175344796,
+   "sha256": "fd8645dd76e62b68fc0cebd06958e6d052f7046334fda2d2cc8be6d5946bdbac",
    "parts": [
-    "f/e656b6e4b69fcae8d15b4cb5.0"
+    "f/fd8645dd76e62b68fc0cebd0.0",
+    "f/fd8645dd76e62b68fc0cebd0.1",
+    "f/fd8645dd76e62b68fc0cebd0.2",
+    "f/fd8645dd76e62b68fc0cebd0.3"
+   ]
+  },
+  {
+   "path": "_update/patch.pck",
+   "size": 1787064,
+   "sha256": "1dd1ed9e17a894505c0de06939814ecdfc1ccaf69053725d7062f5a52ec61735",
+   "parts": [
+    "f/1dd1ed9e17a894505c0de069.0"
    ]
   },
   {
