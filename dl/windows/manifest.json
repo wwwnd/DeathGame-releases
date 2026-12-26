@@ -1,12 +1,12 @@
 {
- "version": "0.1.19",
+ "version": "0.1.20",
  "date": "2026-12-26",
- "time": "2026-12-26T06:25:08+00:00",
- "code": "8034add",
+ "time": "2026-12-26T09:20:03+00:00",
+ "code": "d24e592",
  "base_code": "89e54f3",
  "platform": "windows",
  "notes": [
-  "左腕の光が、向こう側の弱点に当たらないようにした"
+  "報告に、出撃を通した速さが付くようにした"
  ],
  "files": [
   {
@@ -67,10 +67,10 @@
   },
   {
    "path": "_update/patch.pck",
-   "size": 1240484,
-   "sha256": "29aacf4f57d9e91d0c5f924af14780e4031033cd6697b8cb6a44a29107df9308",
+   "size": 1247280,
+   "sha256": "f9fa764563872dc63d3fb6a824bcf2ec518cf6b778c007f692aae03d9a7b2ace",
    "parts": [
-    "f/29aacf4f57d9e91d0c5f924a.0"
+    "f/f9fa764563872dc63d3fb6a8.0"
    ]
   },
   {
