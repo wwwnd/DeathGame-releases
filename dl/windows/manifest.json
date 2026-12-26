@@ -1,18 +1,12 @@
 {
- "version": "0.1.8",
+ "version": "0.1.9",
  "date": "2026-12-26",
- "time": "2026-12-26T01:17:04+00:00",
- "code": "1a3b0da",
- "base_code": "1a3b0da",
+ "time": "2026-12-26T01:37:16+00:00",
+ "code": "5b66a50",
+ "base_code": "89e54f3",
  "platform": "windows",
  "notes": [
-  "1 回の出撃に 3 つのミッション。果たすとお金がもらえ、部屋の機械で買える",
-  "待機部屋を近未来の部屋に作り直した",
-  "出撃中にミニマップを足した",
-  "背中と左腕の強化を足した",
-  "RPK とデザートイーグルを足した",
-  "新しい敵を 3 種足した",
-  "音と演出を細かくした"
+  "更新で落とす量を小さくした"
  ],
  "files": [
   {
@@ -35,15 +29,31 @@
   },
   {
    "path": "_update/base.pck",
-   "size": 229847468,
-   "sha256": "0ad4c745f101e7f4a59c0cf1544d75adfeeaeec79a40021859709a0df75026c2",
+   "size": 197872824,
+   "sha256": "0d6049194a11abe4982afffabbf8cd8945989f656ca13c19b701d995fb75c925",
    "parts": [
-    "f/0ad4c745f101e7f4a59c0cf1.0",
-    "f/0ad4c745f101e7f4a59c0cf1.1",
-    "f/0ad4c745f101e7f4a59c0cf1.2",
-    "f/0ad4c745f101e7f4a59c0cf1.3",
-    "f/0ad4c745f101e7f4a59c0cf1.4",
-    "f/0ad4c745f101e7f4a59c0cf1.5"
+    "f/0d6049194a11abe4982afffa.0",
+    "f/0d6049194a11abe4982afffa.1",
+    "f/0d6049194a11abe4982afffa.2",
+    "f/0d6049194a11abe4982afffa.3",
+    "f/0d6049194a11abe4982afffa.4"
+   ]
+  },
+  {
+   "path": "_update/add1.pck",
+   "size": 47190236,
+   "sha256": "9b0367ed6619545d309e39ac4e14afd4f5df35015b5d85aea26411339d1c6051",
+   "parts": [
+    "f/9b0367ed6619545d309e39ac.0",
+    "f/9b0367ed6619545d309e39ac.1"
+   ]
+  },
+  {
+   "path": "_update/patch.pck",
+   "size": 983964,
+   "sha256": "1f72114b9de8d94ceab39dcfb96cbc55bf74559c35049ade34f237c9f2058a45",
+   "parts": [
+    "f/1f72114b9de8d94ceab39dcf.0"
    ]
   },
   {
