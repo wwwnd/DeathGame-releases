@@ -1,15 +1,15 @@
 {
- "version": "0.1.28",
+ "version": "0.1.29",
  "date": "2026-12-27",
- "time": "2026-12-27T16:06:28+00:00",
- "code": "327cca2c",
+ "time": "2026-12-27T18:48:11+00:00",
+ "code": "1ce3c7e7",
  "base_code": "89e54f3",
  "platform": "windows",
  "notes": [
-  "ソロは、本部とのやりとりで進む 8 回の話になった。マルチは協力しないと難しい。セーブは別々(いまの続きは両方に残る)",
-  "運河に大ダコ。新しい敵:鋏手・舌虫・寄生バチの屍・ムカデ型。敵の体と動きの直し",
-  "昔の銃と近未来の銃を足した。部品の強化で銃の見た目が変わる。腰の装備は鉤索に",
-  "戦いの途中の止まりと、出撃前の待ち時間をへらした。待機所の設備と回復カプセルを作り直した"
+  "弾の種類を 18 から 9 にまとめた。7.62 も 1 つ(持っている弾はまとまって残る)",
+  "標本の部屋の奥に大物の広間。倒して生きて帰ると並ぶ。回復カプセルに体ごと入る",
+  "サプレッサーの銃声を変え、静かに撃つと敵の湧きが少しへる。威力は少し下がる",
+  "町に浮く光の玉、スライディングの出しすぎ、スライド装填の強すぎを直した"
  ],
  "files": [
   {
@@ -146,11 +146,19 @@
    ]
   },
   {
-   "path": "_update/patch.pck",
-   "size": 3107200,
-   "sha256": "cb49b67e8c73ec474699f1206c98ebaca919188e079d2ffc091636df9562f525",
+   "path": "_update/add12.pck",
+   "size": 7116348,
+   "sha256": "38778bbdc1b1174577b52ed62bcc47ba6039b0ac9f0ee9d5821fb454731a67fc",
    "parts": [
-    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.28/cb49b67e8c73ec474699f120.0"
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.29/38778bbdc1b1174577b52ed6.0"
+   ]
+  },
+  {
+   "path": "_update/patch.pck",
+   "size": 3186108,
+   "sha256": "465c5bf745cbad0d5d864d5f661052d1cae6324530f8ed59f92ecbeffb293e6e",
+   "parts": [
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.29/465c5bf745cbad0d5d864d5f.0"
    ]
   },
   {
