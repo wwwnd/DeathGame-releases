@@ -1,5 +1,5 @@
 {
- "version": "0.1.25",
+ "version": "0.1.25.1",
  "date": "2026-12-27",
  "time": "2026-12-27T08:52:19+00:00",
  "code": "a091c579",
@@ -23,10 +23,10 @@
   },
   {
    "path": "ReturnOrTerminate.pck",
-   "size": 15135460,
-   "sha256": "5050122c49fcdaa800c1f20252a2c82e1799cada0269a940318c944a14a164dc",
+   "size": 30210500,
+   "sha256": "bb1a526aa5340c07a271ecb00e347f11f373c5f3feb27dead8793346ff855b6d",
    "parts": [
-    "f/5050122c49fcdaa800c1f202.0"
+    "f/bb1a526aa5340c07a271ecb0.0"
    ]
   },
   {
@@ -1634,11 +1634,5 @@
    ]
   }
  ],
- "setup": {
-  "file": "dl/windows/ReturnOrTerminate.zip",
-  "size": 87736306,
-  "exe": "ed705182f07eb6dc4b5e9443ff24ef91256c11acd01bf0ae6442547b679a33ea",
-  "pck": "5050122c49fcdaa800c1f20252a2c82e1799cada0269a940318c944a14a164dc",
-  "dotnet": "17211e4e3e32e7818eddb7c5f5f27c0c30153ddb686d21f5ae108454cfc4d345"
- }
+ "bridge": true
 }
