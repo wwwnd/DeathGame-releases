@@ -1,14 +1,15 @@
 {
- "version": "0.1.27",
+ "version": "0.1.28",
  "date": "2026-12-27",
- "time": "2026-12-27T11:31:39+00:00",
- "code": "a7b0a8db",
+ "time": "2026-12-27T16:06:28+00:00",
+ "code": "327cca2c",
  "base_code": "89e54f3",
  "platform": "windows",
  "notes": [
-  "敵が出る時に画面が止まるのを直した。画質の「自動」が PC に合わせて変わる",
-  "文字のチャット。めずらしい銃 3 丁。生物兵器の保管庫になったケース",
-  "待機所の光のはね返りと映りこみ。翼手の新しい声"
+  "ソロは、本部とのやりとりで進む 8 回の話になった。マルチは協力しないと難しい。セーブは別々(いまの続きは両方に残る)",
+  "運河に大ダコ。新しい敵:鋏手・舌虫・寄生バチの屍・ムカデ型。敵の体と動きの直し",
+  "昔の銃と近未来の銃を足した。部品の強化で銃の見た目が変わる。腰の装備は鉤索に",
+  "戦いの途中の止まりと、出撃前の待ち時間をへらした。待機所の設備と回復カプセルを作り直した"
  ],
  "files": [
   {
@@ -133,11 +134,23 @@
    ]
   },
   {
-   "path": "_update/patch.pck",
-   "size": 2497860,
-   "sha256": "c94863fab11f5333f9b33b35c51ac43affe7c7a39bda6305d132d0a84380cc40",
+   "path": "_update/add11.pck",
+   "size": 206672484,
+   "sha256": "b42ba35615ca59a07f3d70c972d62f5ae89a879021fe92198faccc94cf17910e",
    "parts": [
-    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.27/c94863fab11f5333f9b33b35.0"
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.28/b42ba35615ca59a07f3d70c9.0",
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.28/b42ba35615ca59a07f3d70c9.1",
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.28/b42ba35615ca59a07f3d70c9.2",
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.28/b42ba35615ca59a07f3d70c9.3",
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.28/b42ba35615ca59a07f3d70c9.4"
+   ]
+  },
+  {
+   "path": "_update/patch.pck",
+   "size": 3107200,
+   "sha256": "cb49b67e8c73ec474699f1206c98ebaca919188e079d2ffc091636df9562f525",
+   "parts": [
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.28/cb49b67e8c73ec474699f120.0"
    ]
   },
   {
