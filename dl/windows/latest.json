@@ -1,14 +1,14 @@
 {
- "version": "0.1.26",
+ "version": "0.1.27",
  "date": "2026-12-27",
- "time": "2026-12-27T10:46:16+00:00",
- "code": "7f2f89fd",
+ "time": "2026-12-27T11:31:39+00:00",
+ "code": "a7b0a8db",
  "base_code": "89e54f3",
  "platform": "windows",
  "notes": [
-  "ミッションを作り直した。町に気配・英語の町の名前・銃の新しい名前",
-  "待機所が生きて見える。射撃場の奥に敵の標本・Loading に町の動画",
-  "両手の見え方・地面のすき間・車の黒い板などの直し"
+  "敵が出る時に画面が止まるのを直した。画質の「自動」が PC に合わせて変わる",
+  "文字のチャット。めずらしい銃 3 丁。生物兵器の保管庫になったケース",
+  "待機所の光のはね返りと映りこみ。翼手の新しい声"
  ],
  "files": [
   {
@@ -125,11 +125,19 @@
    ]
   },
   {
-   "path": "_update/patch.pck",
-   "size": 2397128,
-   "sha256": "8608e493c9463f3bf676b8f47c3e14aeb80bcc7fc576e6f849d243704f936485",
+   "path": "_update/add10.pck",
+   "size": 18662636,
+   "sha256": "ca6b598a640b2d7d2d4b03c70a007845f30bcdac3a8dc9d9d180e63f3b02aea0",
    "parts": [
-    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.26/8608e493c9463f3bf676b8f4.0"
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.27/ca6b598a640b2d7d2d4b03c7.0"
+   ]
+  },
+  {
+   "path": "_update/patch.pck",
+   "size": 2497860,
+   "sha256": "c94863fab11f5333f9b33b35c51ac43affe7c7a39bda6305d132d0a84380cc40",
+   "parts": [
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.27/c94863fab11f5333f9b33b35.0"
    ]
   },
   {
