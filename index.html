@@ -21,13 +21,19 @@
          line-height:1.8; -webkit-font-smoothing:antialiased; }
   html, body { overflow-x:clip; }
   main { position:relative; max-width:1240px; margin:0 auto; padding:0 clamp(24px,6vw,72px); }
-  .body { position:absolute; z-index:-1; top:0; right:clamp(0px,4vw,60px); width:min(46vw,600px); aspect-ratio:1/2;
+  .town { position:absolute; z-index:-2; inset:0 0 auto; height:max(100svh,640px); overflow:hidden; }
+  .town video { width:100%; height:100%; object-fit:cover; object-position:42% 50%; filter:brightness(.85) contrast(1.15) saturate(1.5); }
+  .town::after { content:""; position:absolute; inset:0; background:
+          linear-gradient(transparent 45%,var(--bg) 100%), linear-gradient(90deg,rgba(5,5,6,.75),rgba(5,5,6,.1) 60%,rgba(5,5,6,.3)); }
+  .town.still { background:url(hp/town.jpg) 42% 50%/cover; }
+  .town.still video { display:none; }
+  .body { position:absolute; z-index:-1; mix-blend-mode:screen; top:0; right:clamp(0px,4vw,60px); width:min(46vw,600px); aspect-ratio:1/2;
           -webkit-mask-image:linear-gradient(#000 35%,transparent 82%); mask-image:linear-gradient(#000 35%,transparent 82%); }
-  .body img { position:absolute; inset:0; width:100%; height:100%; opacity:.62; }
+  .body img { position:absolute; inset:0; width:100%; height:100%; opacity:.8; }
   .body img + img { opacity:.3; animation:beat 3.4s ease-in-out infinite; }
   @keyframes beat { 0%,100% { opacity:.12; } 45% { opacity:.95; } }
   .top { min-height:min(100svh,860px); display:flex; flex-direction:column; justify-content:center; padding:64px 0; }
-  h1 { font-weight:300; font-size:clamp(52px,8.4vw,112px); line-height:1.08; letter-spacing:.03em; color:#8d8d8a; }
+  h1 { font-weight:300; font-size:clamp(52px,8.4vw,112px); line-height:1.08; letter-spacing:.03em; color:#b4b4b0; }
   h1 span { display:block; }
   h1 b { font-weight:300; color:#fff; }
   .what { margin:28px 0 44px; font-size:17px; }
@@ -46,7 +52,8 @@
   @media (hover:none) and (pointer:coarse) { .phone { display:block; } }
   @media (max-width:720px) {
     .body { width:100vw; right:0; top:0; }
-    .body img { opacity:.5; }
+    .body img { opacity:.6; }
+    .town::after { background:linear-gradient(rgba(5,5,6,.35),rgba(5,5,6,.45) 45%,var(--bg) 96%); }
     .top { min-height:100svh; justify-content:flex-end; padding:0 0 56px; }
     h1 { font-size:clamp(46px,15vw,76px); }
     .what { margin:18px 0 28px; }
@@ -56,6 +63,16 @@
 </style>
 </head>
 <body>
+<!-- 題名の画面と同じ町を流す。動きを減らす設定の人と、自動で流せない時は、止まった絵にする -->
+<div class="town" aria-hidden="true"><video src="hp/town.mp4" muted loop playsinline preload="auto"></video></div>
+<script>
+  (function () {
+    var t = document.querySelector(".town"), v = t.firstChild, still = function () { t.classList.add("still"); };
+    v.muted = true; v.onerror = still;
+    if (matchMedia("(prefers-reduced-motion:reduce)").matches) { v.removeAttribute("src"); still(); return; }
+    var p = v.play(); if (p) p.catch(still);
+  })();
+</script>
 <main>
   <div class="body" aria-hidden="true"><img src="hp/body.webp" alt=""><img src="hp/heart.webp" alt=""></div>
   <section class="top">
