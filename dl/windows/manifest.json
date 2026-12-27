@@ -1,14 +1,14 @@
 {
- "version": "0.1.24",
- "date": "2026-12-26",
- "time": "2026-12-26T19:55:45+00:00",
- "code": "c6a3ae21",
+ "version": "0.1.25",
+ "date": "2026-12-27",
+ "time": "2026-12-27T08:52:19+00:00",
+ "code": "a091c579",
  "base_code": "89e54f3",
  "platform": "windows",
  "notes": [
-  "キャラクター A とスーツ。待機所とホログラムを作り直した",
-  "作業台の強化と改造・装備のランク・選べる指令・上司の無線",
-  "ボイスチャット(B キー)・スタミナ・よじ登りの高さ・走り撃ちと反動"
+  "キャラクター B の体。4 人の得意な事・近接武器・置いて守る道具・特別な部品",
+  "町を奪い返す目標と決戦・新しいミッションと出来事・日替わりの指令",
+  "途中から友達が入れる・まぎれる敵・倒れた兵士・バグの直し"
  ],
  "files": [
   {
@@ -23,10 +23,10 @@
   },
   {
    "path": "ReturnOrTerminate.pck",
-   "size": 15134948,
-   "sha256": "c916ea454374b52ba239107b4046fb04c96523d9b0b178ae14646ce00396f9e2",
+   "size": 15135460,
+   "sha256": "5050122c49fcdaa800c1f20252a2c82e1799cada0269a940318c944a14a164dc",
    "parts": [
-    "f/c916ea454374b52ba239107b.0"
+    "f/5050122c49fcdaa800c1f202.0"
    ]
   },
   {
@@ -104,11 +104,21 @@
    ]
   },
   {
-   "path": "_update/patch.pck",
-   "size": 1988652,
-   "sha256": "3f6481d2aaa1e40d5796fe89da823bc2f8955b5fb23d6cccec4eae789f6a180c",
+   "path": "_update/add8.pck",
+   "size": 90178092,
+   "sha256": "9ed7884a05f8a5c34e97f99eeb5e946a7e8a0d8d5a0ddab77ef5e55c568fc7f8",
    "parts": [
-    "f/3f6481d2aaa1e40d5796fe89.0"
+    "f/9ed7884a05f8a5c34e97f99e.0",
+    "f/9ed7884a05f8a5c34e97f99e.1",
+    "f/9ed7884a05f8a5c34e97f99e.2"
+   ]
+  },
+  {
+   "path": "_update/patch.pck",
+   "size": 2290028,
+   "sha256": "5d76509fb6de2fdb8a340493a0b537a434ad5cb45e118c4d63e5dd43464d3195",
+   "parts": [
+    "f/5d76509fb6de2fdb8a340493.0"
    ]
   },
   {
@@ -129,10 +139,10 @@
   },
   {
    "path": "data_Game_windows_x86_64/Game.dll",
-   "size": 49152,
-   "sha256": "70156a0969f781c2a9a2f671ad10ec46f7a26a7c45fa25cb22739e98539a9780",
+   "size": 49664,
+   "sha256": "b8491e70c2bbb0428f589b8af441934bc66c670a06aecb84ee53e43b4c6062f5",
    "parts": [
-    "f/70156a0969f781c2a9a2f671.0"
+    "f/b8491e70c2bbb0428f589b8a.0"
    ]
   },
   {
@@ -202,17 +212,17 @@
   {
    "path": "data_Game_windows_x86_64/OnlineKit.dll",
    "size": 45056,
-   "sha256": "a837fa2e023888004567f3c99810fccf56c2b2ceb5d95f5370783d5ce09fd7f7",
+   "sha256": "939fa42bcc8fac9df23ab13255ce0054dc807c8c9579ae0f58749c4884f624ba",
    "parts": [
-    "f/a837fa2e023888004567f3c9.0"
+    "f/939fa42bcc8fac9df23ab132.0"
    ]
   },
   {
    "path": "data_Game_windows_x86_64/Sample.Shared.dll",
    "size": 9216,
-   "sha256": "92aa2d636ec6cbfd2f1c110019a50299d444c044e20308c3e91eaf2beedb9946",
+   "sha256": "6761e5b505a0b5a40500ed581552f56ed849e5bd81bb0c91a644d2a86f0e4b47",
    "parts": [
-    "f/92aa2d636ec6cbfd2f1c1100.0"
+    "f/6761e5b505a0b5a40500ed58.0"
    ]
   },
   {
@@ -1626,9 +1636,9 @@
  ],
  "setup": {
   "file": "dl/windows/ReturnOrTerminate.zip",
-  "size": 87735801,
+  "size": 87736306,
   "exe": "ed705182f07eb6dc4b5e9443ff24ef91256c11acd01bf0ae6442547b679a33ea",
-  "pck": "c916ea454374b52ba239107b4046fb04c96523d9b0b178ae14646ce00396f9e2",
-  "dotnet": "555fd25499143bfaf66af0fda84cb7e91ec5e90365d3257a9921cc3da59f8925"
+  "pck": "5050122c49fcdaa800c1f20252a2c82e1799cada0269a940318c944a14a164dc",
+  "dotnet": "17211e4e3e32e7818eddb7c5f5f27c0c30153ddb686d21f5ae108454cfc4d345"
  }
 }
