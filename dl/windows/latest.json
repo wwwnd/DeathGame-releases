@@ -1,14 +1,13 @@
 {
- "version": "0.1.31",
+ "version": "0.1.32",
  "date": "2026-12-28",
- "time": "2026-12-28T09:01:51+00:00",
- "code": "d1f44811",
+ "time": "2026-12-28T11:20:12+00:00",
+ "code": "756e3b70",
  "base_code": "89e54f3",
  "platform": "windows",
  "notes": [
-  "タイトルの背景に霧をもどし、光とピントを映画のように",
-  "タイトルのうしろのゾンビが歩く",
-  "タイトルのメニューの場所を直した"
+  "タイトルの背景を、Loading のあいだに読みこみ切るようにした",
+  "タイトルの背景が、はじめからくっきり出る"
  ],
  "files": [
   {
@@ -23,10 +22,10 @@
   },
   {
    "path": "ReturnOrTerminate.pck",
-   "size": 19944260,
-   "sha256": "02ea9e738bccf2dd899fb4fea228254f6e9b4ea36a2068e2398390d5c54393e4",
+   "size": 20082100,
+   "sha256": "3d5b3be2ed62b7037d4136f09870d5849726979693bb07b4bb0095d3d21cd226",
    "parts": [
-    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.31/02ea9e738bccf2dd899fb4fe.0"
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.32/3d5b3be2ed62b7037d4136f0.0"
    ]
   },
   {
@@ -172,11 +171,19 @@
    ]
   },
   {
-   "path": "_update/patch.pck",
-   "size": 3247964,
-   "sha256": "532ca58197ed0a5f3d1fd713237d499f5362c627617471870213804658b04d4b",
+   "path": "_update/add15.pck",
+   "size": 5372944,
+   "sha256": "9e8be0c90d5fab1c7a758e758712d78a7f20f16b81e5c9950a40df540decb330",
    "parts": [
-    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.31/532ca58197ed0a5f3d1fd713.0"
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.32/9e8be0c90d5fab1c7a758e75.0"
+   ]
+  },
+  {
+   "path": "_update/patch.pck",
+   "size": 3259612,
+   "sha256": "aaba0e5fe8c1c0fd47b4d17f5fae451d9b57f890939e8ce55b4856a8212715e5",
+   "parts": [
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.32/aaba0e5fe8c1c0fd47b4d17f.0"
    ]
   },
   {
@@ -1693,10 +1700,10 @@
   }
  ],
  "setup": {
-  "file": "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.31/ReturnOrTerminate.zip",
-  "size": 92412609,
+  "file": "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.32/ReturnOrTerminate.zip",
+  "size": 92552481,
   "exe": "ed705182f07eb6dc4b5e9443ff24ef91256c11acd01bf0ae6442547b679a33ea",
-  "pck": "02ea9e738bccf2dd899fb4fea228254f6e9b4ea36a2068e2398390d5c54393e4",
+  "pck": "3d5b3be2ed62b7037d4136f09870d5849726979693bb07b4bb0095d3d21cd226",
   "dotnet": "17211e4e3e32e7818eddb7c5f5f27c0c30153ddb686d21f5ae108454cfc4d345"
  }
 }
