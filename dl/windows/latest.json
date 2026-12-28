@@ -1,13 +1,12 @@
 {
- "version": "0.1.32",
+ "version": "0.1.33",
  "date": "2026-12-28",
- "time": "2026-12-28T11:20:12+00:00",
- "code": "756e3b70",
+ "time": "2026-12-28T13:08:43+00:00",
+ "code": "bb774573",
  "base_code": "89e54f3",
  "platform": "windows",
  "notes": [
-  "タイトルの背景を、Loading のあいだに読みこみ切るようにした",
-  "タイトルの背景が、はじめからくっきり出る"
+  "Loading の映像をきれいに撮り直し、タイトルと明るさをそろえました"
  ],
  "files": [
   {
@@ -22,10 +21,10 @@
   },
   {
    "path": "ReturnOrTerminate.pck",
-   "size": 20082100,
-   "sha256": "3d5b3be2ed62b7037d4136f09870d5849726979693bb07b4bb0095d3d21cd226",
+   "size": 25412308,
+   "sha256": "2e98ad0df5b029fbc3b77c26f80af094886a426fa3d28a57c12e6e02a2a884d4",
    "parts": [
-    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.32/3d5b3be2ed62b7037d4136f0.0"
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.33/2e98ad0df5b029fbc3b77c26.0"
    ]
   },
   {
@@ -179,11 +178,19 @@
    ]
   },
   {
+   "path": "_update/add16.pck",
+   "size": 10698892,
+   "sha256": "131ce9668ed77a161af3ba9cf336edb7257d87a42eccb3ab9efe843e18d39a90",
+   "parts": [
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.33/131ce9668ed77a161af3ba9c.0"
+   ]
+  },
+  {
    "path": "_update/patch.pck",
    "size": 3259612,
-   "sha256": "aaba0e5fe8c1c0fd47b4d17f5fae451d9b57f890939e8ce55b4856a8212715e5",
+   "sha256": "9ae7cfa597809f3aa9c05e02ed612c747e6b3df55c9bb32741a1fbcdbeaa4021",
    "parts": [
-    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.32/aaba0e5fe8c1c0fd47b4d17f.0"
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.33/9ae7cfa597809f3aa9c05e02.0"
    ]
   },
   {
@@ -1700,10 +1707,10 @@
   }
  ],
  "setup": {
-  "file": "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.32/ReturnOrTerminate.zip",
-  "size": 92552481,
+  "file": "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.33/ReturnOrTerminate.zip",
+  "size": 97655425,
   "exe": "ed705182f07eb6dc4b5e9443ff24ef91256c11acd01bf0ae6442547b679a33ea",
-  "pck": "3d5b3be2ed62b7037d4136f09870d5849726979693bb07b4bb0095d3d21cd226",
+  "pck": "2e98ad0df5b029fbc3b77c26f80af094886a426fa3d28a57c12e6e02a2a884d4",
   "dotnet": "17211e4e3e32e7818eddb7c5f5f27c0c30153ddb686d21f5ae108454cfc4d345"
  }
 }
