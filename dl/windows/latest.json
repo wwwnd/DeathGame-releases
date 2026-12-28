@@ -1,12 +1,12 @@
 {
- "version": "0.1.33",
+ "version": "0.1.34",
  "date": "2026-12-28",
- "time": "2026-12-28T13:08:43+00:00",
- "code": "bb774573",
+ "time": "2026-12-28T13:50:03+00:00",
+ "code": "bcb39dd2",
  "base_code": "89e54f3",
  "platform": "windows",
  "notes": [
-  "Loading の映像をきれいに撮り直し、タイトルと明るさをそろえました"
+  "コレクションに全種の敵が早くそろうようにしました。MX-16 の弾の線と火が、銃口から出るように直しました"
  ],
  "files": [
   {
@@ -186,11 +186,19 @@
    ]
   },
   {
-   "path": "_update/patch.pck",
-   "size": 3259612,
-   "sha256": "9ae7cfa597809f3aa9c05e02ed612c747e6b3df55c9bb32741a1fbcdbeaa4021",
+   "path": "_update/add17.pck",
+   "size": 3022524,
+   "sha256": "09c6274e624443e27a59f52f136fb20086c4a9a7bfbf0f27416e80df9a76f273",
    "parts": [
-    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.33/9ae7cfa597809f3aa9c05e02.0"
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.34/09c6274e624443e27a59f52f.0"
+   ]
+  },
+  {
+   "path": "_update/patch.pck",
+   "size": 3259532,
+   "sha256": "661cd030fcb982c3b8ca953e966bb7582ebd339786fdedc4b87d61343d07fd9c",
+   "parts": [
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.34/661cd030fcb982c3b8ca953e.0"
    ]
   },
   {
