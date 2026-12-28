@@ -1,12 +1,16 @@
 {
- "version": "0.1.34",
+ "version": "0.1.35",
  "date": "2026-12-28",
- "time": "2026-12-28T13:50:03+00:00",
- "code": "bcb39dd2",
+ "time": "2026-12-28T16:44:52+00:00",
+ "code": "fae159d1",
  "base_code": "89e54f3",
  "platform": "windows",
  "notes": [
-  "コレクションに全種の敵が早くそろうようにしました。MX-16 の弾の線と火が、銃口から出るように直しました"
+  "なぐる武器で、ねらうボタンを押しているあいだ、ガードできるようにしました",
+  "ゾンビの目が、うっすら光るようにしました",
+  "武器の強化と設備の復旧に要る数を、少し上げました",
+  "部品を拾う時に、どの武器種に付くかが分かるようにしました",
+  "タイトルの Continue の日時を、見分けやすくしました"
  ],
  "files": [
   {
@@ -22,9 +26,9 @@
   {
    "path": "ReturnOrTerminate.pck",
    "size": 25412308,
-   "sha256": "2e98ad0df5b029fbc3b77c26f80af094886a426fa3d28a57c12e6e02a2a884d4",
+   "sha256": "7747d7842b5d70632deaee4c5eb4dfb9f07ca5f9b79c8b10a8a5a66ca5f6995b",
    "parts": [
-    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.33/2e98ad0df5b029fbc3b77c26.0"
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.35/7747d7842b5d70632deaee4c.0"
    ]
   },
   {
@@ -195,10 +199,10 @@
   },
   {
    "path": "_update/patch.pck",
-   "size": 3259532,
-   "sha256": "661cd030fcb982c3b8ca953e966bb7582ebd339786fdedc4b87d61343d07fd9c",
+   "size": 3265980,
+   "sha256": "16181b8c1b6a92d7fa3abc4aceae50eb4412517614a6eaa2c922e5a7f3aadfc8",
    "parts": [
-    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.34/661cd030fcb982c3b8ca953e.0"
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.35/16181b8c1b6a92d7fa3abc4a.0"
    ]
   },
   {
@@ -1715,10 +1719,10 @@
   }
  ],
  "setup": {
-  "file": "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.33/ReturnOrTerminate.zip",
-  "size": 97655425,
+  "file": "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.35/ReturnOrTerminate.zip",
+  "size": 97655428,
   "exe": "ed705182f07eb6dc4b5e9443ff24ef91256c11acd01bf0ae6442547b679a33ea",
-  "pck": "2e98ad0df5b029fbc3b77c26f80af094886a426fa3d28a57c12e6e02a2a884d4",
+  "pck": "7747d7842b5d70632deaee4c5eb4dfb9f07ca5f9b79c8b10a8a5a66ca5f6995b",
   "dotnet": "17211e4e3e32e7818eddb7c5f5f27c0c30153ddb686d21f5ae108454cfc4d345"
  }
 }
