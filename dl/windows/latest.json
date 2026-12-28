@@ -1,16 +1,15 @@
 {
- "version": "0.1.35",
+ "version": "0.1.36",
  "date": "2026-12-28",
- "time": "2026-12-28T16:44:52+00:00",
- "code": "fae159d1",
+ "time": "2026-12-28T20:29:46+00:00",
+ "code": "4736b4de",
  "base_code": "89e54f3",
  "platform": "windows",
  "notes": [
-  "なぐる武器で、ねらうボタンを押しているあいだ、ガードできるようにしました",
-  "ゾンビの目が、うっすら光るようにしました",
-  "武器の強化と設備の復旧に要る数を、少し上げました",
-  "部品を拾う時に、どの武器種に付くかが分かるようにしました",
-  "タイトルの Continue の日時を、見分けやすくしました"
+  "出撃先を、もっと暗く怖くしました",
+  "Loading の画面を、暗い治療室に替えました",
+  "Loading の文字を、こすれて欠けた形にしました",
+  "中の作りを整理しました。遊びの数字は変えていません"
  ],
  "files": [
   {
@@ -25,10 +24,10 @@
   },
   {
    "path": "ReturnOrTerminate.pck",
-   "size": 25412308,
-   "sha256": "7747d7842b5d70632deaee4c5eb4dfb9f07ca5f9b79c8b10a8a5a66ca5f6995b",
+   "size": 27073932,
+   "sha256": "9c7715802c3ec3fb6a07aa945de108486cf55c919cf935f9355f6c0155567208",
    "parts": [
-    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.35/7747d7842b5d70632deaee4c.0"
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.36/9c7715802c3ec3fb6a07aa94.0"
    ]
   },
   {
@@ -199,10 +198,10 @@
   },
   {
    "path": "_update/patch.pck",
-   "size": 3265980,
-   "sha256": "16181b8c1b6a92d7fa3abc4aceae50eb4412517614a6eaa2c922e5a7f3aadfc8",
+   "size": 5183688,
+   "sha256": "7752c886bbc0631687e988f00af5674260be5b97a435ab79db651b4ba8e42701",
    "parts": [
-    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.35/16181b8c1b6a92d7fa3abc4a.0"
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.36/7752c886bbc0631687e988f0.0"
    ]
   },
   {
@@ -1719,10 +1718,10 @@
   }
  ],
  "setup": {
-  "file": "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.35/ReturnOrTerminate.zip",
-  "size": 97655428,
+  "file": "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.36/ReturnOrTerminate.zip",
+  "size": 99227647,
   "exe": "ed705182f07eb6dc4b5e9443ff24ef91256c11acd01bf0ae6442547b679a33ea",
-  "pck": "7747d7842b5d70632deaee4c5eb4dfb9f07ca5f9b79c8b10a8a5a66ca5f6995b",
+  "pck": "9c7715802c3ec3fb6a07aa945de108486cf55c919cf935f9355f6c0155567208",
   "dotnet": "17211e4e3e32e7818eddb7c5f5f27c0c30153ddb686d21f5ae108454cfc4d345"
  }
 }
