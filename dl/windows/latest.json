@@ -1,15 +1,14 @@
 {
- "version": "0.1.30",
+ "version": "0.1.31",
  "date": "2026-12-28",
- "time": "2026-12-28T05:45:29+00:00",
- "code": "f025e69c",
+ "time": "2026-12-28T09:01:51+00:00",
+ "code": "d1f44811",
  "base_code": "89e54f3",
  "platform": "windows",
  "notes": [
-  "タイトルを作り直した。焼けて欠けた題名、暗く怖い町、英語のメニュー",
-  "操作キャラクター 4 人の体・顔・スーツを作り直した",
-  "ソロを 1 人で果たせるきつさに直した。眼柱と織り手は中ボスの枠に",
-  "織り手の声と攻撃の音、炎の形を作り直した"
+  "タイトルの背景に霧をもどし、光とピントを映画のように",
+  "タイトルのうしろのゾンビが歩く",
+  "タイトルのメニューの場所を直した"
  ],
  "files": [
   {
@@ -24,10 +23,10 @@
   },
   {
    "path": "ReturnOrTerminate.pck",
-   "size": 22461236,
-   "sha256": "073f7dd1c4018bf30257af8c172d2c9ee774e37e84c1af3aa702fab27aaf0a06",
+   "size": 19944260,
+   "sha256": "02ea9e738bccf2dd899fb4fea228254f6e9b4ea36a2068e2398390d5c54393e4",
    "parts": [
-    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.30/073f7dd1c4018bf30257af8c.0"
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.31/02ea9e738bccf2dd899fb4fe.0"
    ]
   },
   {
@@ -165,11 +164,19 @@
    ]
   },
   {
-   "path": "_update/patch.pck",
-   "size": 3237040,
-   "sha256": "86bf93ab85a4e5a8983f5a216a7a8e60ccf869fb6dbf1bb00a250a20b5cf46f1",
+   "path": "_update/add14.pck",
+   "size": 5235856,
+   "sha256": "4cdb9ec9a33ded857a23f80cabfcb3fc580f421925a6a889662c8161ef099cc6",
    "parts": [
-    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.30/86bf93ab85a4e5a8983f5a21.0"
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.31/4cdb9ec9a33ded857a23f80c.0"
+   ]
+  },
+  {
+   "path": "_update/patch.pck",
+   "size": 3247964,
+   "sha256": "532ca58197ed0a5f3d1fd713237d499f5362c627617471870213804658b04d4b",
+   "parts": [
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.31/532ca58197ed0a5f3d1fd713.0"
    ]
   },
   {
@@ -1686,10 +1693,10 @@
   }
  ],
  "setup": {
-  "file": "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.30/ReturnOrTerminate.zip",
-  "size": 95001827,
+  "file": "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.31/ReturnOrTerminate.zip",
+  "size": 92412609,
   "exe": "ed705182f07eb6dc4b5e9443ff24ef91256c11acd01bf0ae6442547b679a33ea",
-  "pck": "073f7dd1c4018bf30257af8c172d2c9ee774e37e84c1af3aa702fab27aaf0a06",
+  "pck": "02ea9e738bccf2dd899fb4fea228254f6e9b4ea36a2068e2398390d5c54393e4",
   "dotnet": "17211e4e3e32e7818eddb7c5f5f27c0c30153ddb686d21f5ae108454cfc4d345"
  }
 }
