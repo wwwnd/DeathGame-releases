@@ -1,15 +1,15 @@
 {
- "version": "0.1.29",
- "date": "2026-12-27",
- "time": "2026-12-27T18:48:11+00:00",
- "code": "1ce3c7e7",
+ "version": "0.1.30",
+ "date": "2026-12-28",
+ "time": "2026-12-28T05:45:29+00:00",
+ "code": "f025e69c",
  "base_code": "89e54f3",
  "platform": "windows",
  "notes": [
-  "弾の種類を 18 から 9 にまとめた。7.62 も 1 つ(持っている弾はまとまって残る)",
-  "標本の部屋の奥に大物の広間。倒して生きて帰ると並ぶ。回復カプセルに体ごと入る",
-  "サプレッサーの銃声を変え、静かに撃つと敵の湧きが少しへる。威力は少し下がる",
-  "町に浮く光の玉、スライディングの出しすぎ、スライド装填の強すぎを直した"
+  "タイトルを作り直した。焼けて欠けた題名、暗く怖い町、英語のメニュー",
+  "操作キャラクター 4 人の体・顔・スーツを作り直した",
+  "ソロを 1 人で果たせるきつさに直した。眼柱と織り手は中ボスの枠に",
+  "織り手の声と攻撃の音、炎の形を作り直した"
  ],
  "files": [
   {
@@ -24,10 +24,10 @@
   },
   {
    "path": "ReturnOrTerminate.pck",
-   "size": 30210500,
-   "sha256": "bb1a526aa5340c07a271ecb00e347f11f373c5f3feb27dead8793346ff855b6d",
+   "size": 22461236,
+   "sha256": "073f7dd1c4018bf30257af8c172d2c9ee774e37e84c1af3aa702fab27aaf0a06",
    "parts": [
-    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.26/bb1a526aa5340c07a271ecb0.0"
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.30/073f7dd1c4018bf30257af8c.0"
    ]
   },
   {
@@ -154,11 +154,22 @@
    ]
   },
   {
-   "path": "_update/patch.pck",
-   "size": 3186108,
-   "sha256": "465c5bf745cbad0d5d864d5f661052d1cae6324530f8ed59f92ecbeffb293e6e",
+   "path": "_update/add13.pck",
+   "size": 175325872,
+   "sha256": "f091a827d60fc84375e8c12ec812b33497f57a57773003ba0bd22f16af93fc21",
    "parts": [
-    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.29/465c5bf745cbad0d5d864d5f.0"
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.30/f091a827d60fc84375e8c12e.0",
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.30/f091a827d60fc84375e8c12e.1",
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.30/f091a827d60fc84375e8c12e.2",
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.30/f091a827d60fc84375e8c12e.3"
+   ]
+  },
+  {
+   "path": "_update/patch.pck",
+   "size": 3237040,
+   "sha256": "86bf93ab85a4e5a8983f5a216a7a8e60ccf869fb6dbf1bb00a250a20b5cf46f1",
+   "parts": [
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.30/86bf93ab85a4e5a8983f5a21.0"
    ]
   },
   {
@@ -1675,10 +1686,10 @@
   }
  ],
  "setup": {
-  "file": "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.26/ReturnOrTerminate.zip",
-  "size": 102652554,
+  "file": "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.30/ReturnOrTerminate.zip",
+  "size": 95001827,
   "exe": "ed705182f07eb6dc4b5e9443ff24ef91256c11acd01bf0ae6442547b679a33ea",
-  "pck": "bb1a526aa5340c07a271ecb00e347f11f373c5f3feb27dead8793346ff855b6d",
+  "pck": "073f7dd1c4018bf30257af8c172d2c9ee774e37e84c1af3aa702fab27aaf0a06",
   "dotnet": "17211e4e3e32e7818eddb7c5f5f27c0c30153ddb686d21f5ae108454cfc4d345"
  }
 }
