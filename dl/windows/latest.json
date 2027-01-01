@@ -1,16 +1,19 @@
 {
- "version": "0.1.37",
+ "version": "0.1.38",
  "date": "2027-01-01",
- "time": "2027-01-01T12:43:35+00:00",
- "code": "bb9d7632",
+ "time": "2027-01-01T15:52:10+00:00",
+ "code": "dd62ba1c",
  "base_code": "89e54f3",
  "platform": "windows",
  "notes": [
-  "起動した時に、注意書きが出ます。その間に読みこみが進みます",
-  "Loading に、新しい絵が 5 枚入りました。行き先で変わります",
-  "待機所が暗くなり、電力が落ちています。もどるまで、設備の一部と射撃場は使えません",
-  "帰りのヘリが変わりました。任務を全部果たすと、離れた所にヘリが来ます。飛び去る前に、はしごで乗りこんでください",
-  "ヘリに乗れた人だけが、生きて帰れます"
+  "敵の攻撃を受けると、感染値が上がります。たまると、弾がちらばるなど、戦いにくくなります",
+  "出撃先で血清の素材を見つけて持ち帰ると、回復カプセルで感染値を下げられます",
+  "マルチも、ソロと同じ順で話が進むようになりました。マルチのセーブは、話だけ 1 回めから始まります。ほかの記録は残ります",
+  "任務が 3 種類ふえました。無線の声もふえました",
+  "町ごとに、敵の姿と動きが変わります",
+  "近接武器を、作業台で 3 段まで強化できます。刀とグローブは、直前のガードで攻撃をはじけます",
+  "ボクシンググローブと、少し変わった銃が 2 丁ふえました",
+  "助けた兵士の見た目が変わり、待機所に治療室ができました"
  ],
  "files": [
   {
@@ -206,11 +209,21 @@
    ]
   },
   {
-   "path": "_update/patch.pck",
-   "size": 3560484,
-   "sha256": "1696ce7e0ac444e268586cf61fc89cf75b9e0c7640229d72616f86c5f92976c2",
+   "path": "_update/add19.pck",
+   "size": 117629664,
+   "sha256": "c520f8d49353934519d3caa9a096cfdf2fed96be2010a2ce7d3653393d7d45a6",
    "parts": [
-    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.37/1696ce7e0ac444e268586cf6.0"
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.38/c520f8d49353934519d3caa9.0",
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.38/c520f8d49353934519d3caa9.1",
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.38/c520f8d49353934519d3caa9.2"
+   ]
+  },
+  {
+   "path": "_update/patch.pck",
+   "size": 3792124,
+   "sha256": "f4ed2a117de062e7e5fb89e650cdb1db479b239777ffbe8241e3a06208a35c0a",
+   "parts": [
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.38/f4ed2a117de062e7e5fb89e6.0"
    ]
   },
   {
@@ -222,19 +235,35 @@
    ]
   },
   {
-   "path": "data_Game_windows_x86_64/Game.deps.json",
-   "size": 29007,
-   "sha256": "11ce65091ed85d2ce5a25e23e305795666ef6db0d4fb3870920d3ecc7e13e0a4",
+   "path": "data_Game_windows_x86_64/DeathGame.Base.dll",
+   "size": 37376,
+   "sha256": "447910bda692aa65fe4c1156508abf67c3b9111a03fb19097705bc1cef512510",
    "parts": [
-    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.26/11ce65091ed85d2ce5a25e23.0"
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.38/447910bda692aa65fe4c1156.0"
+   ]
+  },
+  {
+   "path": "data_Game_windows_x86_64/DeathGame.Shared.dll",
+   "size": 8192,
+   "sha256": "8e920eecdff0d62cc2bd616ec6343f1623313ed12ad3ffcd8e46156d7fc9fe82",
+   "parts": [
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.38/8e920eecdff0d62cc2bd616e.0"
+   ]
+  },
+  {
+   "path": "data_Game_windows_x86_64/Game.deps.json",
+   "size": 29044,
+   "sha256": "48c9dd26a5c357dcccec1425af0f490673b57cfc2ad2ba2535ef5d78158f75ec",
+   "parts": [
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.38/48c9dd26a5c357dcccec1425.0"
    ]
   },
   {
    "path": "data_Game_windows_x86_64/Game.dll",
-   "size": 49664,
-   "sha256": "b8491e70c2bbb0428f589b8af441934bc66c670a06aecb84ee53e43b4c6062f5",
+   "size": 47104,
+   "sha256": "e7b8e3688244e17a7a18b7e589675326e1d3d1bd8d8c3ecf8b5a67ce8c3e5471",
    "parts": [
-    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.26/b8491e70c2bbb0428f589b8a.0"
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.38/e7b8e3688244e17a7a18b7e5.0"
    ]
   },
   {
@@ -299,22 +328,6 @@
    "sha256": "eb1ec668afae517eb7a91effa2a8f0fb3a5a0ac38d4921d1d2a8d86f38074ecf",
    "parts": [
     "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.26/eb1ec668afae517eb7a91eff.0"
-   ]
-  },
-  {
-   "path": "data_Game_windows_x86_64/OnlineKit.dll",
-   "size": 45056,
-   "sha256": "939fa42bcc8fac9df23ab13255ce0054dc807c8c9579ae0f58749c4884f624ba",
-   "parts": [
-    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.26/939fa42bcc8fac9df23ab132.0"
-   ]
-  },
-  {
-   "path": "data_Game_windows_x86_64/Sample.Shared.dll",
-   "size": 9216,
-   "sha256": "6761e5b505a0b5a40500ed581552f56ed849e5bd81bb0c91a644d2a86f0e4b47",
-   "parts": [
-    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.26/6761e5b505a0b5a40500ed58.0"
    ]
   },
   {
@@ -1727,10 +1740,10 @@
   }
  ],
  "setup": {
-  "file": "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.37/ReturnOrTerminate.zip",
-  "size": 99230285,
+  "file": "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.38/ReturnOrTerminate.zip",
+  "size": 99225532,
   "exe": "ed705182f07eb6dc4b5e9443ff24ef91256c11acd01bf0ae6442547b679a33ea",
   "pck": "04a2df3f8630513d7e4c5d74e2a9e3cb2d8a206131c0bf374a7f03162fb8dce2",
-  "dotnet": "17211e4e3e32e7818eddb7c5f5f27c0c30153ddb686d21f5ae108454cfc4d345"
+  "dotnet": "5d4be12972303e331d185007ca89b0984315c5f036ca9b88c7a7e3e03763bfc9"
  }
 }
