@@ -2,88 +2,161 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
-<meta name="theme-color" content="#030404">
-<title>Return Or Terminate</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Return Or Terminate|1〜4人の協力サバイバルFPS</title>
+<meta name="description" content="封鎖された町へ降り、押し寄せる敵を撃ち、迎えのヘリで帰る。1〜4人で遊ぶ、Windowsの協力サバイバルFPS。無料のテスト版を配布中。">
+<link rel="canonical" href="https://wwwnd.github.io/DeathGame-releases/">
+<link rel="icon" href="hp/icon.png" type="image/png">
+<meta name="theme-color" content="#050606">
+<meta property="og:site_name" content="Return Or Terminate">
 <meta property="og:title" content="Return Or Terminate">
-<meta property="og:description" content="奪い、生きて帰れ。">
+<meta property="og:description" content="奪い、生きて帰れ。1〜4人の協力サバイバルFPS。Windowsで無料配布中。">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:url" content="https://wwwnd.github.io/DeathGame-releases/">
 <meta property="og:image" content="https://raw.githubusercontent.com/wwwnd/DeathGame-releases/site/hp/card.jpg?v=e93bdc5a">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<!-- 友達に送るゲームのページ。tools/release.py が {{…}} を埋めて index.html にする。絵と字は tools/release_site/hp/(字を足したら tools/make_site_fonts.py) -->
-<style>
-  @font-face { font-family:"Hanken"; src:url(hp/en.woff2) format("woff2"); font-weight:100 900; font-display:swap; }
-  @font-face { font-family:"ZenKaku"; src:url(hp/ja.woff2) format("woff2"); font-display:swap; }
-  :root { --bg:#030404; --text:#dedbd2; --sub:#9b9a92; --dim:#77766f; --line:#2b2c2a; --bone:#cfcabc; }
-  * { box-sizing:border-box; margin:0; }
-  body { background:var(--bg); color:var(--text); font-family:"Hanken","ZenKaku","Yu Gothic","Hiragino Sans",sans-serif;
-         line-height:1.8; -webkit-font-smoothing:antialiased; }
-  html, body { overflow-x:clip; }
-  main { position:relative; max-width:1240px; margin:0 auto; padding:0 clamp(24px,6vw,72px); }
-  .town { position:absolute; z-index:-2; inset:0 0 auto; height:max(100svh,640px); overflow:hidden; }
-  .town video { width:100%; height:100%; object-fit:cover; object-position:68% 50%; filter:brightness(1.3); }
-  .town::after { content:""; position:absolute; inset:0; background:linear-gradient(transparent 60%,var(--bg) 100%), linear-gradient(90deg,rgba(3,4,4,.72),transparent 58%); }
-  .town.still { background:url(hp/town.jpg) 68% 50%/cover; }
-  .town.still video { display:none; }
-  .top { min-height:min(100svh,860px); display:flex; flex-direction:column; justify-content:center; padding:64px 0; }
-  /* 題名:焼けて欠けた文字(ゲームのタイトルと同じ)。ときどき、明かりが弱まる */
-  h1 { position:relative; width:min(100%,600px); aspect-ratio:1400/559; }
-  h1 img { position:absolute; inset:0; width:100%; height:100%; }
-  h1 img { animation:lamp 9s linear infinite; }
-  @keyframes lamp { 0%,61%,66%,100% { opacity:1; } 63% { opacity:.55; } 64% { opacity:.9; } 65% { opacity:.62; } }
-  .what { margin:28px 0 44px; font-size:17px; }
-  .dl { align-self:flex-start; min-width:300px; padding:19px 40px; background:var(--bone); color:#0a0a0a; text-align:center;
-        text-decoration:none; font-size:19px; line-height:1.4; transition:background .2s,color .2s; }
-  .dl:hover { background:#fff; }
-  .dl:focus-visible { outline:2px solid var(--bone); outline-offset:4px; }
-  .meta { margin-top:16px; color:var(--sub); font-size:14px; }
-  .phone { display:none; margin-top:6px; font-size:14px; }
-  .start { max-width:560px; padding:0 0 112px; }
-  h2 { font-weight:400; font-size:20px; padding-bottom:14px; border-bottom:1px solid var(--line); }
-  ol { list-style:none; padding:0; counter-reset:n; }
-  li { counter-increment:n; display:grid; grid-template-columns:36px 1fr; padding:18px 0; border-bottom:1px solid #1d1d1d; font-size:16px; }
-  li::before { content:counter(n); color:var(--dim); }
-  li small { display:block; color:var(--sub); font-size:14px; }
-  @media (hover:none) and (pointer:coarse) { .phone { display:block; } }
-  @media (max-width:720px) {
-    .town video, .town.still { object-position:66% 50%; background-position:66% 50%; }
-    .town { height:56svh; }      /* 影は上、題名とボタンはその下 */
-    .town::after { background:linear-gradient(transparent 70%,var(--bg) 100%); }
-    .top { min-height:100svh; justify-content:flex-end; padding:0 0 56px; }
-    .what { margin:18px 0 28px; }
-    .dl { align-self:stretch; min-width:0; }
-  }
-  @media (prefers-reduced-motion:reduce) { h1 img { animation:none; } .dl { transition:none; } }
-</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Return Or Terminate","url":"https://wwwnd.github.io/DeathGame-releases/","image":"https://raw.githubusercontent.com/wwwnd/DeathGame-releases/site/hp/card.jpg","description":"封鎖された町へ降り、押し寄せる敵を撃ち、迎えのヘリで帰る。1〜4人の協力サバイバルFPS。","genre":["FPS","サバイバル","協力プレイ"],"gamePlatform":"Windows","operatingSystem":"Windows 10, Windows 11","applicationCategory":"Game","inLanguage":["ja","en"],"playMode":["SinglePlayer","CoOp"],"numberOfPlayers":{"@type":"QuantitativeValue","minValue":1,"maxValue":4},"softwareVersion":"0.1.36","offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"}}</script>
+<!-- ゲームのホームページ。tools/release.py が {{…}} を埋めて index.html にする。絵・字・動き(page.css・page.js・range.js)は tools/release_site/hp/。字を足したら tools/make_site_fonts.py -->
+<link rel="preload" href="hp/ja.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="hp/page.css?v=96a513ee">
 </head>
 <body>
-<!-- 題名の画面と同じ町を流す。動きを減らす設定の人と、自動で流せない時は、止まった絵にする -->
-<div class="town" aria-hidden="true"><video src="hp/town.mp4" muted loop playsinline preload="auto"></video></div>
-<script>
-  (function () {
-    var t = document.querySelector(".town"), v = t.firstChild, still = function () { t.classList.add("still"); };
-    v.muted = true; v.onerror = still;
-    if (matchMedia("(prefers-reduced-motion:reduce)").matches) { v.removeAttribute("src"); still(); return; }
-    var p = v.play(); if (p) p.catch(still);
-  })();
-</script>
+<a class="skip" href="#download">ダウンロードへ進む</a>
+<header class="bar">
+  <a class="mark" href="#top">Return Or Terminate</a>
+  <nav aria-label="ページの中"><a href="#play">撃つ</a><a href="#flow">流れ</a><a href="#foes">敵</a><a href="#arms">銃</a><a href="#body">改造</a><a href="#crew">4人</a><a href="#towns">町</a></nav>
+  <button class="snd" id="snd" type="button" aria-pressed="false">音 切</button>
+  <a class="get" href="#download">ダウンロード</a>
+  <i class="gauge" aria-hidden="true"></i>
+</header>
+
 <main>
-  <section class="top">
-    <h1><img src="hp/title.webp" alt="Return Or Terminate"></h1>
-    <p class="what">奪い、生きて帰れ。</p>
-    <a class="dl" href="https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.36/ReturnOrTerminate.zip" download>ダウンロード</a>
-    <p class="meta">Windows / 99 MB / Ver 0.1.36</p>
-    <p class="phone">Windowsのパソコンで開いてください。</p>
-  </section>
-  <section class="start">
-    <h2>始め方</h2>
+<section class="hero" id="top">
+  <div class="film" aria-hidden="true"><video poster="hp/town.jpg" src="hp/town.mp4" muted loop playsinline preload="auto"></video></div>
+  <div class="torch" aria-hidden="true"></div>
+  <canvas class="holes" aria-hidden="true"></canvas>
+  <div class="in">
+    <h1><img src="hp/title.webp" width="1400" height="559" alt="Return Or Terminate"></h1>
+    <p class="say">奪い、生きて帰れ。</p>
+    <p class="what">封鎖された町へ降り、押し寄せる敵を撃ち、迎えのヘリで帰る。<br>1〜4人の協力サバイバルFPS。</p>
+    <p class="go"><a class="btn" data-get href="https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.36/ReturnOrTerminate.zip" download>無料でダウンロード</a><a class="btn thin" href="#play">ここで撃ってみる</a></p>
+    <p class="meta">Windows 10 / 11 ・ Ver 0.1.36 ・ 開発中のテスト版</p>
+  </div>
+</section>
+
+<section class="reel" aria-label="ゲームの映像">
+  <div class="screen"><video poster="hp/play.jpg" data-src="hp/play.mp4" muted loop playsinline preload="none" aria-label="実際のゲーム画面。銃を撃ち、近づく敵を倒す"></video></div>
+  <ul class="facts">
+    <li><b>1〜4<small>人</small></b>最後まで全員が味方</li>
+    <li><b>5〜10<small>分</small></b>1回の出撃の長さ</li>
+    <li><b>28<small>丁</small></b>撃ち味の違う銃</li>
+    <li><b>18<small>種</small></b>倒し方の違う敵</li>
+  </ul>
+</section>
+
+<section class="play" id="play">
+  <div class="head"><h2>30秒、持ちこたえろ。</h2><p>このページの中で撃てます。敵の体と動き、銃声は、ゲームと同じ物です。</p></div>
+  <div class="range" id="range">
+    <canvas tabindex="-1" aria-label="射撃の場面"></canvas>
+    <div class="hud" aria-hidden="true"><span class="t">0:30</span><span class="k"></span><span class="hp"><i></i></span><span class="am"><b>30</b> / 30</span></div>
+    <div class="gate">
+      <button class="btn" type="button" id="fire">撃ちはじめる</button>
+      <p class="keys"><span class="pc">左クリックで撃つ・Rでこめる・Escでやめる</span><span class="ph">敵にふれて撃つ</span></p>
+    </div>
+    <div class="over" hidden>
+      <p class="res" role="status"></p><p class="num"><b></b><span></span></p>
+      <p class="go"><a class="btn" data-get href="https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.36/ReturnOrTerminate.zip" download>本編をダウンロード</a><button class="btn thin" type="button" id="again">もう一度</button><a class="btn thin" id="post" target="_blank" rel="noopener">結果をXに投稿</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="flow" id="flow">
+  <div class="head"><h2>出撃して、奪って、帰る。</h2></div>
+  <div class="steps">
+    <div class="pics" aria-hidden="true"><img src="hp/flow-rest.webp" alt="" class="on" loading="lazy"><img src="hp/flow-out.webp" alt="" loading="lazy"><img src="hp/flow-ride.webp" alt="" loading="lazy"><img src="hp/flow-mod.webp" alt="" loading="lazy"></div>
     <ol>
-      <li><div>zipを右クリックして「すべて展開」</div></li>
-      <li><div>ReturnOrTerminate.exe を開く<small>青い警告が出たら「詳細情報」、「実行」の順に押す</small></div></li>
-      <li><div>読み込みが終わるまで待つ<small>初回だけ、ゲーム本体をダウンロードします</small></div></li>
+      <li><img src="hp/flow-rest.webp" alt="待機所" loading="lazy"><h3>待機所で備える</h3><p>銃と薬を選び、行き先を決める。設備を直すほど、できる事がふえる。</p></li>
+      <li><img src="hp/flow-out.webp" alt="出撃した町" loading="lazy"><h3>町の一画へ降りる</h3><p>任務は3つ。順番は自由。その間も、敵は見えない所から湧きつづける。</p></li>
+      <li><img src="hp/flow-ride.webp" alt="迎えを待つ戦い" loading="lazy"><h3>残り30秒、走る</h3><p>迎えの場所が光る。近づくヘリの音に、敵も寄ってくる。</p></li>
+      <li><img src="hp/flow-mod.webp" alt="改造を選ぶ画面" loading="lazy"><h3>体を作り変える</h3><p>生きて帰るたび、改造を1つ選ぶ。<em>全滅すれば、持ち出した物も改造も失う。</em></p></li>
     </ol>
-  </section>
+  </div>
+</section>
+
+<section class="foes" id="foes">
+  <div class="stick">
+    <div class="head"><h2>同じ撃ち方では、倒せない。</h2></div>
+    <ul class="line" tabindex="0" aria-label="敵の一覧。横に送れます"></ul>
+  </div>
+</section>
+
+<section class="arms" id="arms">
+  <div class="head"><h2>銃は28丁。反動も、装填も違う。</h2><p>作業台で強化し、部品を付け、使いこむほどのびる。</p></div>
+  <div class="rack"></div>
+  <figure class="big"><img alt="" width="1200" height="420"><figcaption><b></b><span></span></figcaption></figure>
+</section>
+
+<section class="body" id="body">
+  <div class="head"><h2>生きて帰るたび、体が変わる。</h2><p>1つの部位は3段まで。3段めで、2つの極みから1つを選ぶ。</p></div>
+  <div class="scan"><div class="fig" aria-hidden="true"></div><ul class="parts"></ul></div>
+</section>
+
+<section class="crew" id="crew">
+  <div class="head"><h2>4人は、得意な事が違う。</h2></div>
+  <ul></ul>
+</section>
+
+<section class="towns" id="towns">
+  <div class="head"><h2>実在の街から起こした、4つの町。</h2><p>それぞれ4つの区画。迎えが来るまで、封鎖の外へは出られない。</p></div>
+  <ul></ul>
+</section>
+
+<section class="ways">
+  <div><h2>1人で</h2><p>決まった順に、町を進む。頼れるのは、自分の腕と設備だけ。</p></div>
+  <div><h2>4人で</h2><p>6けたの番号を伝えれば、同じ部屋に入れる。薬と弾を分け、倒れた仲間を起こす。声でも話せる。</p></div>
+</section>
+
+<section class="down" id="download">
+  <div class="film" aria-hidden="true"><img src="hp/end.webp" alt="" loading="lazy"></div>
+  <div class="in">
+    <h2>帰ってこい。</h2>
+    <p class="go"><a class="btn wide" data-get href="https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.36/ReturnOrTerminate.zip" download>無料でダウンロード</a></p>
+    <p class="meta">Ver 0.1.36 ・ 2026-12-28 ・ zip 99 MB</p>
+    <div class="send"><p>遊ぶにはWindowsのパソコンが要ります。リンクを自分に送っておけます。</p><button class="btn thin" type="button" id="send">リンクを送る</button></div>
+    <div class="cols">
+      <div><h3>始め方</h3><ol>
+        <li>zipを右クリックして「すべて展開」</li>
+        <li>ReturnOrTerminate.exe を開く</li>
+        <li>青い警告が出たら「詳細情報」、「実行」の順に押す</li>
+        <li>初回だけ、残りの約1.3 GBをダウンロードするのを待つ</li></ol></div>
+      <div><h3>動く環境</h3><dl>
+        <dt>OS</dt><dd>Windows 10 / 11(64ビット)</dd>
+        <dt>空き容量</dt><dd>約2 GB</dd>
+        <dt>通信</dt><dd>初回の起動と、協力プレイに必要</dd>
+        <dt>操作</dt><dd>キーボードとマウス、コントローラー</dd>
+        <dt>言葉</dt><dd>日本語、英語</dd></dl></div>
+    </div>
+    <div class="faq">
+      <details><summary>お金はかかりますか?</summary><p>いま配っているテスト版は、無料です。</p></details>
+      <details><summary>青い警告が出るのはなぜですか?</summary><p>配りはじめて間もない個人制作のソフトに、Windowsが出す確認です。このページから落とした物か確かめてから、進めてください。</p></details>
+      <details><summary>パソコンの性能が足りるか心配です。</summary><p>画質は「低」から「最高」まで4段階あります。はじめて起動した時に、パソコンに合わせて自動で選びます。</p></details>
+      <details><summary>新しい版が出たら、落とし直しますか?</summary><p>いいえ。起動すると、変わった所だけを自動で更新します。</p></details>
+      <details><summary>苦手な人が気をつける所はありますか?</summary><p>血、体の損壊、虫に似た敵、暗い場面、強い光の点滅があります。</p></details>
+      <details><summary>不具合を見つけました。</summary><p>ゲーム中のメニューの「報告を送る」から知らせてください。</p></details>
+    </div>
+  </div>
+</section>
 </main>
+
+<footer>
+  <p class="end">Return Or Terminate</p>
+  <p>町は、次の資料を加工して作成:3D都市モデル(Project PLATEAU)<a href="https://www.geospatial.jp/ckan/dataset/plateau-13113-shibuya-ku-2023">渋谷区</a>・<a href="https://www.geospatial.jp/ckan/dataset/plateau-13111-ota-ku-2025">大田区</a>・<a href="https://www.geospatial.jp/ckan/dataset/plateau-14130-kawasaki-shi-2022">川崎市</a>(国土交通省)、<a href="https://3dbag.nl/">3DBAG</a>(TU Delft・3DGI、CC BY 4.0)、<a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>・Overture Maps Foundation(ODbL)</p>
+  <p>体の絵は <a href="https://dbarchive.biosciencedbc.jp/jp/bodyparts3d/lic.html">BodyParts3D</a> © ライフサイエンス統合データベースセンター(CC BY 4.0)を参考に加工。銃声は <a href="https://doi.org/10.5281/zenodo.22286299">C3GD</a> © Sinclair Gurny, Ryan Quinn(CC BY 4.0)ほかの録音を加工。すべての出典は、ゲームのクレジットにあります。</p>
+</footer>
+<div class="stay"><a class="btn" data-get href="https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.36/ReturnOrTerminate.zip" download>無料でダウンロード</a></div>
+<script src="hp/page.js?v=96a513ee" defer></script>
 </body>
 </html>
