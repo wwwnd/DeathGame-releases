@@ -1,15 +1,16 @@
 {
- "version": "0.1.36",
- "date": "2026-12-28",
- "time": "2026-12-28T20:29:46+00:00",
- "code": "4736b4de",
+ "version": "0.1.37",
+ "date": "2027-01-01",
+ "time": "2027-01-01T12:43:35+00:00",
+ "code": "bb9d7632",
  "base_code": "89e54f3",
  "platform": "windows",
  "notes": [
-  "出撃先を、もっと暗く怖くしました",
-  "Loading の画面を、暗い治療室に替えました",
-  "Loading の文字を、こすれて欠けた形にしました",
-  "中の作りを整理しました。遊びの数字は変えていません"
+  "起動した時に、注意書きが出ます。その間に読みこみが進みます",
+  "Loading に、新しい絵が 5 枚入りました。行き先で変わります",
+  "待機所が暗くなり、電力が落ちています。もどるまで、設備の一部と射撃場は使えません",
+  "帰りのヘリが変わりました。任務を全部果たすと、離れた所にヘリが来ます。飛び去る前に、はしごで乗りこんでください",
+  "ヘリに乗れた人だけが、生きて帰れます"
  ],
  "files": [
   {
@@ -24,10 +25,10 @@
   },
   {
    "path": "ReturnOrTerminate.pck",
-   "size": 27073932,
-   "sha256": "9c7715802c3ec3fb6a07aa945de108486cf55c919cf935f9355f6c0155567208",
+   "size": 27076544,
+   "sha256": "04a2df3f8630513d7e4c5d74e2a9e3cb2d8a206131c0bf374a7f03162fb8dce2",
    "parts": [
-    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.36/9c7715802c3ec3fb6a07aa94.0"
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.37/04a2df3f8630513d7e4c5d74.0"
    ]
   },
   {
@@ -197,11 +198,19 @@
    ]
   },
   {
-   "path": "_update/patch.pck",
-   "size": 5183688,
-   "sha256": "7752c886bbc0631687e988f00af5674260be5b97a435ab79db651b4ba8e42701",
+   "path": "_update/add18.pck",
+   "size": 9289552,
+   "sha256": "cedfd0d78e84ea1ff9ef7e18c34be32617812153a64333569b49f2c690e9163b",
    "parts": [
-    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.36/7752c886bbc0631687e988f0.0"
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.37/cedfd0d78e84ea1ff9ef7e18.0"
+   ]
+  },
+  {
+   "path": "_update/patch.pck",
+   "size": 3560484,
+   "sha256": "1696ce7e0ac444e268586cf61fc89cf75b9e0c7640229d72616f86c5f92976c2",
+   "parts": [
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.37/1696ce7e0ac444e268586cf6.0"
    ]
   },
   {
@@ -1718,10 +1727,10 @@
   }
  ],
  "setup": {
-  "file": "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.36/ReturnOrTerminate.zip",
-  "size": 99227647,
+  "file": "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.37/ReturnOrTerminate.zip",
+  "size": 99230285,
   "exe": "ed705182f07eb6dc4b5e9443ff24ef91256c11acd01bf0ae6442547b679a33ea",
-  "pck": "9c7715802c3ec3fb6a07aa945de108486cf55c919cf935f9355f6c0155567208",
+  "pck": "04a2df3f8630513d7e4c5d74e2a9e3cb2d8a206131c0bf374a7f03162fb8dce2",
   "dotnet": "17211e4e3e32e7818eddb7c5f5f27c0c30153ddb686d21f5ae108454cfc4d345"
  }
 }
