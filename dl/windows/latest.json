@@ -1,14 +1,16 @@
 {
- "version": "0.1.39",
+ "version": "0.1.40",
  "date": "2027-01-02",
- "time": "2027-01-02T02:13:50+00:00",
- "code": "e8c05e2a",
+ "time": "2027-01-02T13:02:28+00:00",
+ "code": "b65000e0",
  "base_code": "89e54f3",
  "platform": "windows",
  "notes": [
-  "New Game の Loading で落ちるのを直した",
-  "全滅しても、果たした分のパーツが残る",
-  "M4 の装填の手・敵の銃撃の合図・踏み込みの先押し"
+  "はじめの 1 分「帰れなかった出撃」と、短い新しいロゴ",
+  "大物から逃げて帰れる。倒せばお金",
+  "中心のミッションを果たさずに帰ると「撤退」。はじめのミッションの数を少なく",
+  "ハンドルを探す・発電機を回す、手前の小さな仕事",
+  "銃の名前と、拳銃の見た目を新しく。体力の線も新しく"
  ],
  "files": [
   {
@@ -23,10 +25,10 @@
   },
   {
    "path": "ReturnOrTerminate.pck",
-   "size": 27076544,
-   "sha256": "04a2df3f8630513d7e4c5d74e2a9e3cb2d8a206131c0bf374a7f03162fb8dce2",
+   "size": 18824644,
+   "sha256": "53ee11d5e8d269f4a267c1a331d72a8f246596252038020855597417de9d8339",
    "parts": [
-    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.37/04a2df3f8630513d7e4c5d74.0"
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.40/53ee11d5e8d269f4a267c1a3.0"
    ]
   },
   {
@@ -214,11 +216,20 @@
    ]
   },
   {
-   "path": "_update/patch.pck",
-   "size": 3801220,
-   "sha256": "93324654e5da198c9c69bbbc671f909a86bf7b9134f00a85819ccb3ca2b9d0a8",
+   "path": "_update/add20.pck",
+   "size": 76697952,
+   "sha256": "f93c99ad186a51202794b91c41290c03f03eef12107384e4beea1f72898bbfb7",
    "parts": [
-    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.39/93324654e5da198c9c69bbbc.0"
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.40/f93c99ad186a51202794b91c.0",
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.40/f93c99ad186a51202794b91c.1"
+   ]
+  },
+  {
+   "path": "_update/patch.pck",
+   "size": 3864160,
+   "sha256": "62cc25dd4a17ac6e1abd3f5710b40ba32cc2aa6c975867e9a966763244265eac",
+   "parts": [
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.40/62cc25dd4a17ac6e1abd3f57.0"
    ]
   },
   {
@@ -1735,10 +1746,10 @@
   }
  ],
  "setup": {
-  "file": "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.38/ReturnOrTerminate.zip",
-  "size": 99225532,
+  "file": "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.40/ReturnOrTerminate.zip",
+  "size": 91214663,
   "exe": "ed705182f07eb6dc4b5e9443ff24ef91256c11acd01bf0ae6442547b679a33ea",
-  "pck": "04a2df3f8630513d7e4c5d74e2a9e3cb2d8a206131c0bf374a7f03162fb8dce2",
+  "pck": "53ee11d5e8d269f4a267c1a331d72a8f246596252038020855597417de9d8339",
   "dotnet": "5d4be12972303e331d185007ca89b0984315c5f036ca9b88c7a7e3e03763bfc9"
  }
 }
