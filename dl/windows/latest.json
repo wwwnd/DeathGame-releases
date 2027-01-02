@@ -1,16 +1,15 @@
 {
- "version": "0.1.40",
+ "version": "0.1.41",
  "date": "2027-01-02",
- "time": "2027-01-02T13:02:28+00:00",
- "code": "b65000e0",
+ "time": "2027-01-02T14:27:42+00:00",
+ "code": "76191321",
  "base_code": "89e54f3",
  "platform": "windows",
  "notes": [
-  "はじめの 1 分「帰れなかった出撃」と、短い新しいロゴ",
-  "大物から逃げて帰れる。倒せばお金",
-  "中心のミッションを果たさずに帰ると「撤退」。はじめのミッションの数を少なく",
-  "ハンドルを探す・発電機を回す、手前の小さな仕事",
-  "銃の名前と、拳銃の見た目を新しく。体力の線も新しく"
+  "ハンドガン P28 を 5 段で強化。1 段ごとに部品が替わり、5 段めで残りの弾が見える",
+  "P28 のパーツを、銃口・上・下・弾倉・弾の 5 か所に",
+  "P28 のリロードと、銃を見る動きを細かく",
+  "P28 の銃声と、さわる音を新しく。薬きょうは床で跳ねて転がる"
  ],
  "files": [
   {
@@ -225,11 +224,19 @@
    ]
   },
   {
-   "path": "_update/patch.pck",
-   "size": 3864160,
-   "sha256": "62cc25dd4a17ac6e1abd3f5710b40ba32cc2aa6c975867e9a966763244265eac",
+   "path": "_update/add21.pck",
+   "size": 21169688,
+   "sha256": "8a484a30dfdf85f43a5face9ffe2177314544dc2faf9c3f8bd7c1b38e57c230c",
    "parts": [
-    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.40/62cc25dd4a17ac6e1abd3f57.0"
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.41/8a484a30dfdf85f43a5face9.0"
+   ]
+  },
+  {
+   "path": "_update/patch.pck",
+   "size": 4001080,
+   "sha256": "a3d7b1fa0da4a21d1cd807453513a764f58c413cfec01ce79395c085f9a64354",
+   "parts": [
+    "https://github.com/wwwnd/DeathGame-releases/releases/download/v0.1.41/a3d7b1fa0da4a21d1cd80745.0"
    ]
   },
   {
